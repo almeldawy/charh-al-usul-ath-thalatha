@@ -237,7 +237,7 @@
 })();
 
 /* Web app hors ligne : enregistrement du service worker */
-if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+if (!window.Capacitor && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   window.addEventListener('load', function () {
     navigator.serviceWorker.register('sw.js').catch(function () {});
   });
@@ -250,7 +250,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     try { if (localStorage.getItem(KEY)) return true; } catch (e) {}
     return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   }
-  if (installed()) return;
+  if (window.Capacitor || installed()) return;
   var deferred = null, btn = null;
   function hide() { if (btn) { btn.remove(); btn = null; } }
   function show() {

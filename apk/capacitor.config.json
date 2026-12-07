@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.troisfondements",
+  "appName": "Trois fondements",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f6f7f3"
+  }
+}

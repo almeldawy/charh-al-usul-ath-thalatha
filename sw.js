@@ -1,5 +1,5 @@
 /* Service worker – lecture hors ligne (généré automatiquement) */
-const CACHE = 'usul3-c2aac2e0ed';
+const CACHE = 'usul3-8d91eb0e86';
 const FILES = [
 "./",
 "01-introduction.html",
